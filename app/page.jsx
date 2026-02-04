@@ -22,7 +22,7 @@ const Card = ({ item, darkMode }) => {
       />
       <div className="p-3 text-sm">
         <h1 className="text-lg font-medium my-1">{item.name}</h1>
-        <p>Population: {item.population}</p>
+        <p>Population: {(item.population).toLocaleString()}</p>
         <p>Region: {item.region}</p>
         <p>Capital: {item.capital}</p>
       </div>
@@ -52,7 +52,7 @@ export default function Home() {
             filter={filter}
           ></Filter>
         </div>
-        <div className="flex flex-wrap gap-3 items-center  justify-between w-full flex-1">
+        <div className="flex flex-wrap gap-3 items-start  justify-center w-full flex-1">
           {filtered &&
             !searched &&
             filtered.map((f, i) => {
